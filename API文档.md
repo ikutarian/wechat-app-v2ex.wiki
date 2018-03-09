@@ -28,9 +28,9 @@ https://www.v2ex.com/api/topics/show.json
 
 接受参数：（任选其一）
 
-username: 根据用户名取该用户所发表主题
-node_id: 根据节点id取该节点下所有主题
-node_name: 根据节点名取该节点下所有主题
+* username: 根据用户名取该用户所发表主题
+* node_id: 根据节点id取该节点下所有主题
+* node_name: 根据节点名取该节点下所有主题
 
 ## 所有节点
 
